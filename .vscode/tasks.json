@@ -3,7 +3,7 @@
 	"tasks": [
 		{
 			"type": "npm",
-			"script": "build",
+			"script": "pretest",
 			"group": "build",
 			"problemMatcher": [
 				"$ts-webpack",

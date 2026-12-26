@@ -808,7 +808,8 @@
     "vscode:prepublish": "webpack --mode production",
     "compile2": "tsc -p ./",
     "watch2": "tsc -watch -p ./",
-    "pretest": "npm run compile && npm run lint",
+    "test-compile": "tsc -p tsconfig.test.json",
+    "pretest": "npm run compile && npm run test-compile && npm run lint",
     "lint": "eslint src --ext ts",
     "test": "vscode-test"
   },
@@ -824,6 +825,7 @@
     "@vscode/test-cli": "^0.0.4",
     "@vscode/test-electron": "^2.3.9",
     "eslint": "^8.56.0",
+    "terser-webpack-plugin": "^5.6.1",
     "ts-loader": "^9.5.1",
     "typescript": "^5.3.3",
     "webpack": "^5.90.3",

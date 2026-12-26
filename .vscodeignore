@@ -1,6 +1,10 @@
 .vscode/**
 .vscode-test/**
+.agents/skills/**
+.claude/skills/**
 src/**
+out/**
+tsconfig.test.json
 .gitignore
 .yarnrc
 vsc-extension-quickstart.md

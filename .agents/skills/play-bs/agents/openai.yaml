@@ -1,0 +1,4 @@
+interface:
+  display_name: "FindSuite 기능 기획"
+  short_description: "아이디어를 명세와 검증 가능한 에픽·이슈 초안으로 정리합니다."
+  default_prompt: "$play-bs FindSuite 검색 개선안을 비교하고 기능 정의를 추천해 주세요."

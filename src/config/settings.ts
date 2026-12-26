@@ -1,6 +1,6 @@
 import Ajv, * as ajv from 'ajv';
 import AjvFormats from "ajv-formats";
-import _ from 'lodash';
+import lodash from 'lodash';
 import * as vscode from "vscode";
 import logger from '../utils/logger';
 
@@ -66,7 +66,7 @@ export default class FindSuiteSettings {
             return undefined;
         }
 
-        return _.merge({}, settings.globalValue, settings.workspaceValue, settings.workspaceFolderValue);
+        return lodash.merge({}, settings.globalValue, settings.workspaceValue, settings.workspaceFolderValue);
     }
 
     private static validate(obj: any, property: FindSuitePropertyType) {
@@ -414,7 +414,7 @@ export default class FindSuiteSettings {
             const env = FindSuiteSettings.getPlatform();
             let everythingSearch = everythingSearchProperty;
             if (env in everythingSearch) {
-                everythingSearch = _.merge(everythingSearchProperty, everythingSearchProperty[env] as Partial<EverythingConfig>);
+                everythingSearch = lodash.merge(everythingSearchProperty, everythingSearchProperty[env] as Partial<EverythingConfig>);
             }
             everythingSearch.name = name;
             map.set(name, everythingSearch as EverythingConfig);

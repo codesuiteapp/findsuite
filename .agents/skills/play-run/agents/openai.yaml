@@ -1,0 +1,4 @@
+interface:
+  display_name: "FindSuite 이슈 실행"
+  short_description: "승인된 이슈의 의존성을 확인하고 구현과 통합을 조율합니다."
+  default_prompt: "$play-run 지정한 FindSuite 에픽의 실행 범위와 선행 조건을 확인하고 승인된 작업을 진행해 주세요."

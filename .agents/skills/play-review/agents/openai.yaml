@@ -1,0 +1,4 @@
+interface:
+  display_name: "FindSuite 에픽 검토"
+  short_description: "기획과 구현을 검토하고 근거와 수정 제안을 구분합니다."
+  default_prompt: "$play-review 지정한 FindSuite 에픽의 기획과 구현을 검토하고 반영 후보를 알려 주세요."
